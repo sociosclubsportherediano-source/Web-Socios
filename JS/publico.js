@@ -103,6 +103,16 @@
       '</div></article>';
   }
 
+
+  // Jugadores retirados del plantel: se identifican por el nombre de su imagen.
+  var FOTOS_JUGADORES_RETIRADOS = ['34', '80', '92', '55'];
+  function jugadorRetirado(j) {
+    var foto = String((j && j.foto) || '').split(/[?#]/)[0];
+    var archivo = foto.split(/[\\/]/).pop() || '';
+    var nombre = archivo.replace(/\.[^.]+$/, '');
+    return FOTOS_JUGADORES_RETIRADOS.indexOf(nombre) !== -1;
+  }
+
   /* ---------- Equipo ---------- */
   function iniciarPlantel() {
     var grid = document.getElementById('roster-grid');
@@ -110,7 +120,7 @@
 
     cargar('jugadores.json').then(function (datos) {
       // Se muestran en el mismo orden en que están escritos en jugadores.json
-      var jugadores = datos.jugadores || [];
+      var jugadores = (datos.jugadores || []).filter(function (j) { return !jugadorRetirado(j); });
       grid.innerHTML = jugadores.length
         ? jugadores.map(tarjetaJugador).join('')
         : '<p class="empty-note">Aún no hay jugadores cargados.</p>';
@@ -474,7 +484,7 @@
 
     Promise.all([cargar('cuerpo-tecnico.json'), cargar('jugadores.json')]).then(function (res) {
       var d = res[0].director;
-      var destacados = (res[1].jugadores || []).filter(function (j) { return j.destacado; }).slice(0, 4);
+      var destacados = (res[1].jugadores || []).filter(function (j) { return j.destacado && !jugadorRetirado(j); }).slice(0, 4);
 
       if (cajaDT && d) {
         cajaDT.innerHTML =
