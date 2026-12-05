@@ -71,6 +71,105 @@
       "condicion": "Local",
       "estadio": "Estadio Carlos Alvarado",
       "marcador": null
+    },
+    {
+      "fecha": "2027-01-17",
+      "hora": "",
+      "rival": "Puntarenas",
+      "condicion": "Visitante",
+      "estadio": "",
+      "competencia": "Clausura 2027",
+      "marcador": null
+    },
+    {
+      "fecha": "2027-01-24",
+      "hora": "",
+      "rival": "Cartaginés",
+      "condicion": "Local",
+      "estadio": "",
+      "competencia": "Clausura 2027",
+      "marcador": null
+    },
+    {
+      "fecha": "2027-01-31",
+      "hora": "",
+      "rival": "Saprissa",
+      "condicion": "Visitante",
+      "estadio": "",
+      "competencia": "Clausura 2027",
+      "marcador": null
+    },
+    {
+      "fecha": "2027-02-07",
+      "hora": "",
+      "rival": "Sporting",
+      "condicion": "Local",
+      "estadio": "",
+      "competencia": "Clausura 2027",
+      "marcador": null
+    },
+    {
+      "fecha": "2027-02-14",
+      "hora": "",
+      "rival": "Alajuelense",
+      "condicion": "Visitante",
+      "estadio": "",
+      "competencia": "Clausura 2027",
+      "marcador": null
+    },
+    {
+      "fecha": "2027-02-21",
+      "hora": "",
+      "rival": "San Carlos",
+      "condicion": "Local",
+      "estadio": "",
+      "competencia": "Clausura 2027",
+      "marcador": null
+    },
+    {
+      "fecha": "2027-02-28",
+      "hora": "",
+      "rival": "Pérez Zeledón",
+      "condicion": "Visitante",
+      "estadio": "",
+      "competencia": "Clausura 2027",
+      "marcador": null
+    },
+    {
+      "fecha": "2027-03-03",
+      "hora": "",
+      "rival": "Escorpiones",
+      "condicion": "Local",
+      "estadio": "",
+      "competencia": "Clausura 2027",
+      "marcador": null
+    },
+    {
+      "fecha": "2027-03-07",
+      "hora": "",
+      "rival": "Inter S.C",
+      "condicion": "Local",
+      "estadio": "",
+      "competencia": "Clausura 2027",
+      "marcador": null
+    },
+    {
+      "fecha": "2027-03-14",
+      "hora": "",
+      "rival": "Sporting",
+      "condicion": "Visitante",
+      "estadio": "",
+      "competencia": "Clausura 2027",
+      "marcador": null
+    },
+    {
+      "fecha": "2027-03-21",
+      "hora": "",
+      "rival": "Saprissa",
+      "condicion": "Local",
+      "estadio": "",
+      "competencia": "Clausura 2027",
+      "marcador": null
     }
   ]
 }
