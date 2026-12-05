@@ -1,6 +1,56 @@
 {
   "noticias": [
     {
+      "titulo": "Club Sport Herediano anuncia movimientos en su planilla para la próxima  temporada",
+      "fecha": "2026-11-30",
+      "fecha_hora": "2026-11-30T12:25:12-06:00",
+      "imagen": "https://ehmhligiadhmhmrjnpop.supabase.co/storage/v1/object/public/news-uploads/covers/1796054375913-comunicado-oficial.jpeg",
+      "resumen": "El Club Sport Herediano informa que, como parte del proceso de planificación deportiva y conformación de su planilla para la próxima temporada, se ha tomado la decisión de que los siguientes…",
+      "categoria": "Noticias",
+      "fuente": "herediano.com",
+      "url": "https://www.herediano.com/noticias/club-sport-herediano-anuncia-movimientos-en-su-planilla-para-la-proxima-temporad"
+    },
+    {
+      "titulo": "HEREDIANO VS ESCORPIONES: ENTRADAS A LA VENTA",
+      "fecha": "2026-11-24",
+      "fecha_hora": "2026-11-24T09:24:08-06:00",
+      "imagen": "https://ehmhligiadhmhmrjnpop.supabase.co/storage/v1/object/public/news-uploads/covers/1795533742050-whatsapp-image-2026-11-23-at-9-56-55-am.jpeg",
+      "resumen": "¡Este viernes recibimos a Escorpiones en nuestra CASA! 🏟️❤️💛 🎟️ Entradas a la venta en: Oficinas del Club y…",
+      "categoria": "Noticias",
+      "fuente": "herediano.com",
+      "url": "https://www.herediano.com/noticias/herediano-vs-escorpiones-entradas-a-la-venta"
+    },
+    {
+      "titulo": "Alejandro necesita de su solidaridad para someterse a una cirugía de corazón",
+      "fecha": "2026-11-19",
+      "fecha_hora": "2026-11-19T15:17:41-06:00",
+      "imagen": "https://ehmhligiadhmhmrjnpop.supabase.co/storage/v1/object/public/news-uploads/covers/1795122649019-whatsapp-image-2026-11-19-at-1-47-56-pm.jpeg",
+      "resumen": "Con tan solo tres años, Alejandro enfrenta un importante desafío de salud. Su familia y la Fundación CorAll Family Costa Rica solicitan el apoyo de la población para recaudar ₡30 millones, monto…",
+      "categoria": "Noticias",
+      "fuente": "herediano.com",
+      "url": "https://www.herediano.com/noticias/alejandro-necesita-de-su-solidaridad-para-viajar-someterse-a-una-cirugia-de-cora"
+    },
+    {
+      "titulo": "🔴🟡 ¡RENOVÁ TU MEMBRESÍA Y APROVECHÁ ESTE BENEFICIO ESPECIAL!",
+      "fecha": "2026-11-18",
+      "fecha_hora": "2026-11-18T17:06:35-06:00",
+      "imagen": "https://ehmhligiadhmhmrjnpop.supabase.co/storage/v1/object/public/news-uploads/covers/1795043124572-whatsapp-image-2026-11-17-at-9-01-51-am.jpeg",
+      "resumen": "En el Estadio Carlos Alvarado queremos que sigás siendo parte de nuestra historia. Por eso, durante esta temporada de renovaciones disfrutá de un 10% DE DESCUENTO en tu membresía. ⚽ 📅 Promoción…",
+      "categoria": "Noticias",
+      "fuente": "herediano.com",
+      "url": "https://www.herediano.com/noticias/renova-tu-membresia-y-aprovecha-este-beneficio-especial"
+    },
+    {
+      "titulo": "COMUNICADO OFICIAL",
+      "fecha": "2026-11-07",
+      "fecha_hora": "2026-11-07T13:01:04-06:00",
+      "imagen": "https://ehmhligiadhmhmrjnpop.supabase.co/storage/v1/object/public/news-uploads/covers/1794078264417-4eadf76a-ef63-4bed-ba49-108cedca72f1.jpeg",
+      "resumen": "En relación con la información difundida acerca del nuevo Estadio Eladio Rosabal Cordero, el Club Sport Herediano comunica lo siguiente: La resolución municipal mencionada se encuentra en trámite,…",
+      "categoria": "Noticias",
+      "fuente": "herediano.com",
+      "url": "https://www.herediano.com/noticias/comunicado-oficial-ra41"
+    },
+    {
       "titulo": "HEREDIANO VS INTER SAN CARLOS: ENTRADAS A LA VENTA",
       "fecha": "2026-11-06",
       "fecha_hora": "2026-11-06T16:01:12-06:00",
@@ -249,56 +299,6 @@
       "categoria": "Noticias",
       "fuente": "herediano.com",
       "url": "https://www.herediano.com/noticias/alexandre-lezcano-bienvenido-al-campeon-nacional"
-    },
-    {
-      "titulo": "FERNANDO LESME: BIENVENIDO AL CAMPEÓN NACIONAL",
-      "fecha": "2026-06-22",
-      "fecha_hora": "2026-06-22T14:32:43-06:00",
-      "imagen": "https://ehmhligiadhmhmrjnpop.supabase.co/storage/v1/object/public/news-uploads/covers/1782159885507-lesme.jpeg",
-      "resumen": "El jugador Fernando Lesme será nuevo refuerzo de nuestro equipo para el próximo torneo de Apertura 2026. Lesme se une a “El Team” procedente del Municipal Liberia. Ficha Técnica: Nombre: Fernando…",
-      "categoria": "Noticias",
-      "fuente": "herediano.com",
-      "url": "https://www.herediano.com/noticias/fernando-lesme-bienvenido-al-campeon-nacional"
-    },
-    {
-      "titulo": "¡GRACIAS, TEPA!",
-      "fecha": "2026-06-22",
-      "fecha_hora": "2026-06-22T12:43:29-06:00",
-      "imagen": "https://ehmhligiadhmhmrjnpop.supabase.co/storage/v1/object/public/news-uploads/covers/1782153795428-tepa.jpeg",
-      "resumen": "El Club Sport Herediano informa que el jugador José de Jesús González no continuará formando parte de nuestra institución. Le agradecemos su tiempo, compromiso y entrega al club.",
-      "categoria": "Noticias",
-      "fuente": "herediano.com",
-      "url": "https://www.herediano.com/noticias/gracias-tepa"
-    },
-    {
-      "titulo": "COMUNICADO OFICIAL",
-      "fecha": "2026-06-16",
-      "fecha_hora": "2026-06-16T10:31:39-06:00",
-      "imagen": "https://ehmhligiadhmhmrjnpop.supabase.co/storage/v1/object/public/news-uploads/covers/1781624865743-comunicado-de-prensa-horizontal.jpeg",
-      "resumen": "Apreciada comunidad herediana: Les informamos que, como resultado de un proceso de reestructuración técnica y organizativa por parte del desarrollador de la plataforma, la aplicación oficial del Club…",
-      "categoria": "Noticias",
-      "fuente": "herediano.com",
-      "url": "https://www.herediano.com/noticias/comunicado-oficial"
-    },
-    {
-      "titulo": "Farmacia Jireh llega al nuevo ESTADIO Eladio Rosabal Cordero",
-      "fecha": "2026-06-12",
-      "fecha_hora": "2026-06-12T16:04:24-06:00",
-      "imagen": "https://ehmhligiadhmhmrjnpop.supabase.co/storage/v1/object/public/news-uploads/covers/1781301769333-dsc06400.jpg",
-      "resumen": "La oferta comercial del nuevo Estadio Eladio Rosabal Cordero continúa creciendo con la apertura de Farmacia Jireh, un nuevo establecimiento que se incorpora a la plaza comercial del recinto…",
-      "categoria": "Noticias",
-      "fuente": "herediano.com",
-      "url": "https://www.herediano.com/noticias/farmacia-jireh-llega-al-nuevo-eladio-rosabal-cordero"
-    },
-    {
-      "titulo": "Carta de Jafet Soto hacia el club sport herediano en su 105 aniversario",
-      "fecha": "2026-06-12",
-      "fecha_hora": "2026-06-12T12:29:24-06:00",
-      "imagen": "https://ehmhligiadhmhmrjnpop.supabase.co/storage/v1/object/public/news-uploads/covers/1781285885873-img-2373.png",
-      "resumen": "Querido Club Sport Herediano: Hoy es tu cumpleaños. Hoy cumplís 105 años de vida, de historia y de grandeza. Y aunque el tiempo parezca largo, para quienes te amamos tu historia se siente viva todos…",
-      "categoria": "Noticias",
-      "fuente": "herediano.com",
-      "url": "https://www.herediano.com/noticias/carta-de-jafet-soto-hacia-el-club-sport-herediano-en-su-105-aniversario"
     }
   ]
 }
