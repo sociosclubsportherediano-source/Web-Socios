@@ -1848,38 +1848,39 @@ img.sin-foto {
     border: 0;
 }
 
-
 /* ==========================================================================
-   JUNTA DIRECTIVA: distribución equilibrada en filas de 5, 5 y 3
+   JUNTA DIRECTIVA: distribución centrada en filas de 5, 5 y 3
    ========================================================================== */
 .board-section .board-grid {
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
   gap: 22px;
+  width: 100%;
   max-width: 1180px;
   margin-left: auto;
   margin-right: auto;
 }
 
-/* Centra las tres tarjetas de la última fila (13 integrantes). */
-.board-section .board-grid > .member-card:nth-child(11) { grid-column: 2; }
-.board-section .board-grid > .member-card:nth-child(12) { grid-column: 3; }
-.board-section .board-grid > .member-card:nth-child(13) { grid-column: 4; }
+.board-section .board-grid > .member-card {
+  box-sizing: border-box;
+  flex: 0 1 calc((100% - 88px) / 5);
+  width: auto;
+  min-width: 0;
+}
 
 @media (max-width: 900px) {
-  .board-section .board-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+  .board-section .board-grid > .member-card {
+    flex-basis: calc((100% - 44px) / 3);
   }
-  .board-section .board-grid > .member-card:nth-child(11),
-  .board-section .board-grid > .member-card:nth-child(12),
-  .board-section .board-grid > .member-card:nth-child(13) { grid-column: auto; }
-  .board-section .board-grid > .member-card:nth-child(13) { grid-column: 2; }
 }
 
 @media (max-width: 600px) {
   .board-section .board-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 14px;
   }
-  .board-section .board-grid > .member-card:nth-child(13) { grid-column: 1 / -1; justify-self: center; width: min(100%, 260px); }
+  .board-section .board-grid > .member-card {
+    flex-basis: calc((100% - 14px) / 2);
+  }
 }
+
