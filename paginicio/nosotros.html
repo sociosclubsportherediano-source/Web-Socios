@@ -109,6 +109,83 @@
             </div>
         </section>
 
+        <section class="board-photo-section" aria-labelledby="board-photo-title">
+            <div class="board-photo-card">
+                <div class="board-photo-heading">
+                    <span class="board-photo-kicker">Asociación Deportiva Club Sport Herediano</span>
+                    <h2 id="board-photo-title">Una Junta Directiva, un mismo compromiso</h2>
+                    <p>Un equipo de trabajo unido por el crecimiento y el bienestar de nuestra institución.</p>
+                </div>
+                <div class="board-photo-frame">
+                    <img src="../jd/JD.jpg" alt="Fotografía grupal de la Junta Directiva de la Asociación Deportiva Club Sport Herediano" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <style>
+            .board-photo-section {
+                padding: 54px 5%;
+                background: linear-gradient(180deg, #f7f7f7 0%, #ffffff 100%);
+            }
+            .board-photo-card {
+                max-width: 1120px;
+                margin: 0 auto;
+                padding: clamp(22px, 4vw, 42px);
+                background: #fff;
+                border: 1px solid rgba(0, 0, 0, .08);
+                border-top: 5px solid #c8102e;
+                border-radius: 16px;
+                box-shadow: 0 16px 42px rgba(0, 0, 0, .10);
+            }
+            .board-photo-heading {
+                max-width: 760px;
+                margin: 0 auto 26px;
+                text-align: center;
+            }
+            .board-photo-kicker {
+                display: inline-block;
+                margin-bottom: 9px;
+                color: #a98220;
+                font-size: .76rem;
+                font-weight: 800;
+                letter-spacing: .13em;
+                text-transform: uppercase;
+            }
+            .board-photo-heading h2 {
+                margin: 0 0 10px;
+                color: #171717;
+                font-family: 'Montserrat', sans-serif;
+                font-size: clamp(1.35rem, 3vw, 2rem);
+                font-weight: 800;
+                line-height: 1.2;
+            }
+            .board-photo-heading p {
+                margin: 0;
+                color: #666;
+                font-size: .98rem;
+                line-height: 1.65;
+            }
+            .board-photo-frame {
+                overflow: hidden;
+                padding: 8px;
+                background: linear-gradient(135deg, #c8102e, #d7b44a);
+                border-radius: 12px;
+            }
+            .board-photo-frame img {
+                display: block;
+                width: 100%;
+                height: auto;
+                border-radius: 7px;
+                object-fit: contain;
+                background: #fff;
+            }
+            @media (max-width: 600px) {
+                .board-photo-section { padding: 34px 4%; }
+                .board-photo-card { padding: 20px 14px; border-radius: 12px; }
+                .board-photo-frame { padding: 5px; border-radius: 9px; }
+            }
+        </style>
+
         <section class="mission-vision-section">
             <div class="mv-grid">
                 <div class="mv-card">
