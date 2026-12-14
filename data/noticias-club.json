@@ -1,6 +1,16 @@
 {
   "noticias": [
     {
+      "titulo": "¡Campeones en todas las categorías! La Filial Herediano-Solo Cracks conquista el torneo Interfiliales",
+      "fecha": "2026-12-14",
+      "fecha_hora": "2026-12-14T09:15:03-06:00",
+      "imagen": "https://ehmhligiadhmhmrjnpop.supabase.co/storage/v1/object/public/news-uploads/covers/1797260988738-whatsapp-image-2026-12-13-at-7-31-52-am.jpg",
+      "resumen": "La Filial Herediano-Solo Cracks tuvo una jornada inolvidable el pasado domingo tras proclamarse campeona del torneo Interfiliales en todas sus categorías, quienes demostraron el talento, el…",
+      "categoria": "Noticias",
+      "fuente": "herediano.com",
+      "url": "https://www.herediano.com/noticias/campeones-en-todas-las-categorias-la-filial-herediano-solo-cracks-conquista-el-t"
+    },
+    {
       "titulo": "JEAUSTIN CAMPOS: BIENVENIDO AL EQUIPO QUE NACIÓ GRANDE",
       "fecha": "2026-12-07",
       "fecha_hora": "2026-12-07T16:12:15-06:00",
@@ -289,16 +299,6 @@
       "categoria": "Noticias",
       "fuente": "herediano.com",
       "url": "https://www.herediano.com/noticias/joyfer-chal-bienvenido-al-campeon-nacional"
-    },
-    {
-      "titulo": "HEREDIANO VS PUNTARENAS: ENTRADAS A LA VENTA",
-      "fecha": "2026-07-15",
-      "fecha_hora": "2026-07-15T08:53:06-06:00",
-      "imagen": "https://ehmhligiadhmhmrjnpop.supabase.co/storage/v1/object/public/news-uploads/covers/1784059192486-puntarenas.jpeg",
-      "resumen": "¡El jueves 23 de julio recibimos a Puntarenas en nuestra CASA! 🏟️❤️💛 🎟️ Entradas a la venta en: Oficinas del Club y…",
-      "categoria": "Noticias",
-      "fuente": "herediano.com",
-      "url": "https://www.herediano.com/noticias/herediano-vs-puntarenas-entradas-a-la-venta"
     }
   ]
 }
