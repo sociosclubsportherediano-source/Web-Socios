@@ -1,6 +1,26 @@
 {
   "noticias": [
     {
+      "titulo": "Club Sport Herediano anuncia nuevos  refuerzos para el Torneo de Clausura 2027",
+      "fecha": "2026-12-15",
+      "fecha_hora": "2026-12-15T11:37:51-06:00",
+      "imagen": "https://ehmhligiadhmhmrjnpop.supabase.co/storage/v1/object/public/news-uploads/covers/1797355802249-comunicado-oficial.jpeg",
+      "resumen": "El Club Sport Herediano informa que, como parte del proceso de planificación deportiva y conformación de su planilla para la próxima temporada, incorpora a ocho futbolistas que reforzarán al primer…",
+      "categoria": "Noticias",
+      "fuente": "herediano.com",
+      "url": "https://www.herediano.com/noticias/club-sport-herediano-anuncia-nuevos-refuerzos-para-el-torneo-de-clausura-2027"
+    },
+    {
+      "titulo": "Hammer Hotels incorpora a la reconocida constructora  Edificar S. A. para continuar la construcción del Hotel VISTAH,  Tapestry Collection by Hilton",
+      "fecha": "2026-12-15",
+      "fecha_hora": "2026-12-15T11:02:35-06:00",
+      "imagen": "https://ehmhligiadhmhmrjnpop.supabase.co/storage/v1/object/public/news-uploads/covers/1796745439578-dsc04255-jpg.jpeg",
+      "resumen": "La empresa, con más de 40 años de trayectoria y experiencia en la construcción de diversos hoteles pertenecientes a cadenas internacionales como Four Seasons, Hilton, Marriott International y Hyatt,…",
+      "categoria": "Noticias",
+      "fuente": "herediano.com",
+      "url": "https://www.herediano.com/noticias/hammer-hotels-incorpora-a-la-reconocida-constructora-edificar-s-a-para-continuar"
+    },
+    {
       "titulo": "¡Campeones en todas las categorías! La Filial Herediano-Solo Cracks conquista el torneo Interfiliales",
       "fecha": "2026-12-14",
       "fecha_hora": "2026-12-14T09:15:03-06:00",
@@ -279,26 +299,6 @@
       "categoria": "Noticias",
       "fuente": "herediano.com",
       "url": "https://www.herediano.com/noticias/a-liga-deportiva-alajuelense-a-su-presidente-don-joseph-joseph-a-su-junta-direct"
-    },
-    {
-      "titulo": "COMUNICADO OFICIAL",
-      "fecha": "2026-07-27",
-      "fecha_hora": "2026-07-27T10:26:00-06:00",
-      "imagen": "https://ehmhligiadhmhmrjnpop.supabase.co/storage/v1/object/public/news-uploads/covers/1785152153164-comunicado-de-prensa.jpeg",
-      "resumen": "COMUNICADO OFICIAL El Club Sport Herediano informa que, por disposición de Concacaf y debido a las condiciones de la gramilla del INS Estadio, el partido correspondiente a la Copa Centroamericana…",
-      "categoria": "Noticias",
-      "fuente": "herediano.com",
-      "url": "https://www.herediano.com/noticias/comunicado-oficial-v4e7"
-    },
-    {
-      "titulo": "JOYFER CHAL: BIENVENIDO AL CAMPEÓN NACIONAL",
-      "fecha": "2026-07-16",
-      "fecha_hora": "2026-07-16T20:04:17-06:00",
-      "imagen": "https://ehmhligiadhmhmrjnpop.supabase.co/storage/v1/object/public/news-uploads/covers/1784129226303-joyfer.jpeg",
-      "resumen": "El jugador Joyfer Chal será nuevo refuerzo de nuestro equipo para el próximo torneo de Apertura 2026. Chal se une a “El Team” procedente del Municipal Liberia. Ficha Técnica: Nombre: Joyfer Chal…",
-      "categoria": "Noticias",
-      "fuente": "herediano.com",
-      "url": "https://www.herediano.com/noticias/joyfer-chal-bienvenido-al-campeon-nacional"
     }
   ]
 }
